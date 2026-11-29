@@ -1,10 +1,38 @@
 {
-  "count": 195,
+  "count": 197,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-11-26",
+  "crawled_date_max": "2026-11-29",
   "published_date_min": "2026-04-22",
   "published_date_max": "2026-11-25",
   "papers": [
+    {
+      "arxiv_id": "2605.20785",
+      "title": "Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb$_2$S$_3$",
+      "authors": "Souvik Chakraborty, Wen-Qing Li, Yun Liu",
+      "affiliations": "Institute of Advanced Intelligence and Computing (IAIC), Agency for Science, Technology and Research (A*STAR), Singapore",
+      "published_date": "2026-11-25",
+      "categories": "cond-mat.mtrl-sci, cond-mat.dis-nn",
+      "abstract": "Antimony sulfide (Sb$_2$S$_3$), an Earth-abundant and sustainable chalcogenide, has emerged as a promising phase change material (PCM) due to its ultra-low optical losses, broadband transparency, and reversible phase-change capacity. In this work, we developed a machine learning force field based on the moment tensor potential approach, allowing us to understand the atomistic origin of the structural evolution and crystallization kinetics in Sb$_2$S$_3$ for the first time, by enabling large-scale molecular dynamics simulations (up to 7680 atoms for 40 ns). Sb$_2$S$_3$ has anisotropic growth rates with the (100) facet ($Pnma$ space group) exhibiting the fastest growth due to the strong Sb-S covalent bonding along its quasi-1D ribbon-like structure of its crystalline phase. The maximum growth rate was observed at 875 K, with an optimal undercooling degree of ~100 K, significantly lower than other PCMs like Ge$_2$Sb$_2$Te$_5$ (GST) and GeTe. The activation energy for crystal growth was calculated be around 0.56 eV. Interfacial atomic dynamics revealed an Arrhenius-to-non-Arrhenius transition at ~800 K, with the (100) facet showing the highest diffusion activation energy of 1.56 eV. Unlike the GST and GeTe, the lower activation energy for crystal growth in Sb$_2$S$_3$ indicates that its heterogeneous crystallization is interface-controlled rather than diffusion-limited, with atomic attachment at the solid-liquid interface being energetically favoured over long-range atomic transport. Bonding and ring statistics analyses confirmed that directional covalent bonding plays a fundamental role in guiding structural ordering during crystal growth. These findings provide key insights into the structural, thermodynamic, and kinetic properties of Sb$_2$S$_3$, paving the way for optimizing its functionality including switching speed, reliability, and energy efficiency.",
+      "summary_cn": "利用矩张量机器学习势，将硫化锑相变材料的分子动力学模拟扩展至7680个原子、40纳秒，解析晶化与界面动力学。发现定向共价键导致晶面生长各向异性，生长速率在875 K最高，生长活化能约0.56 eV，揭示界面附着而非长程扩散控制晶化，为低损耗光子材料的开关优化提供依据。",
+      "pdf_filename": "2605.20785.pdf",
+      "crawled_date": "2026-11-29",
+      "notes": "机器学习原子势将相变材料动力学模拟扩展至数十纳秒、数千原子，并解析晶面各向异性和界面控制机制，契合组内功能晶体计算与AI辅助材料设计，可为光学相变材料的动力学筛选提供方法参考。",
+      "pdf_url": "https://arxiv.org/pdf/2605.20785"
+    },
+    {
+      "arxiv_id": "2608.06877",
+      "title": "Autonomous Optimization of Complex Oxides for Thermochemical Fuel Production",
+      "authors": "Shuiping Gong, Mingcheng Li, Han Hao, Zhenhao Zhou, Yi Li, Xiaobo Liao, Cheng Fang, Jian Deng, Jiangang He, Wenpei Gao, Yakun Yuan, Tao Deng, Chaochao Dun, Runxia Cai, Zhenpeng Yao",
+      "affiliations": "Center of Hydrogen Science and School of Materials Science and Engineering, Shanghai Jiao Tong University, China; Innovation Center for Future Materials, Zhangjiang Institute for Advanced Study, Shanghai Jiao Tong University, China; School of Mechanical Engineering, Shanghai Jiao Tong University, China; Acceleration Consortium, Toronto, Canada; Key Laboratory of Advanced Materials and Devices for Post-Moore Chips, Ministry of Education, University of Science and Technology Beijing, China; School of Mathematics and Physics, University of Science and Technology Beijing, China; Department of Chemical and Biological Engineering, University at Buffalo, The State University of New York, United States of America",
+      "published_date": "2026-11-23",
+      "categories": "cond-mat.mtrl-sci",
+      "abstract": "Two-step thermochemical cycles for H2O and CO2 splitting offer a promising route to sustainable fuel production. Their performance depends on redox-active oxides that undergo cyclic reduction and oxidation reactions. Achieving high thermal-to-fuel conversion efficiency requires both favorable redox thermodynamics and sufficiently rapid reaction kinetics. These requirements have shifted materials design toward complex multication oxides, including mixed-cation fluorites, perovskites, and high-entropy oxides. Developing such materials requires the simultaneous optimization of their composition, defect chemistry, phase stability, and morphology. The resulting design space is difficult to explore through sequential trial and error. Thermochemical fuel production therefore provides a compelling testbed for autonomous materials design and optimization. In this study, we first examine why redox-active complex oxides are challenging to develop owing to their multidimensional phase spaces, harsh operating conditions, and competing functional targets. We then discuss how high-throughput computation, automated synthesis, characterization, and testing, together with machine learning, can be integrated into closed-loop workflows to address these challenges. Drawing on advances from broader oxide materials research, we define a capability roadmap encompassing complex-oxide synthesis, operando characterization, robotic testing, condition-aware computation, and multi-objective optimization. Finally, we identify the key experimental, computational, data, and artificial intelligence capabilities required to build self-improving optimization platforms for materials development in thermochemical fuel production",
+      "summary_cn": "面向水和二氧化碳分解制燃料所用复杂氧化物，综述将机器学习、高通量计算、自动合成与机器人测试整合为闭环优化的方法。围绕成分、缺陷、相稳定性和形貌的多目标权衡，提出覆盖原位表征与工况感知计算的能力路线图，明确自主材料平台所需数据与实验基础；本文属于路线图综述，并非新材料性能验证。",
+      "pdf_filename": "2608.06877.pdf",
+      "crawled_date": "2026-11-29",
+      "notes": "围绕复杂氧化物的成分、缺陷、稳定性与反应动力学协同优化，梳理机器学习和自动实验闭环，直接呼应组内功能材料逆向设计与闭环发现；作为路线图综述，适合平台建设参考，不应视为已验证的自主优化性能突破。",
+      "pdf_url": "https://arxiv.org/pdf/2608.06877"
+    },
     {
       "arxiv_id": "2611.33913",
       "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals",
