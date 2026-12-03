@@ -1,10 +1,24 @@
 {
-  "count": 201,
+  "count": 202,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-12-02",
+  "crawled_date_max": "2026-12-03",
   "published_date_min": "2026-04-22",
-  "published_date_max": "2026-11-30",
+  "published_date_max": "2026-12-02",
   "papers": [
+    {
+      "arxiv_id": "2612.03485",
+      "title": "LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material",
+      "authors": "Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov",
+      "affiliations": "Skolkovo Institute of Science and Technology, Moscow, Russia",
+      "published_date": "2026-12-02",
+      "categories": "cond-mat.mtrl-sci, physics.optics",
+      "abstract": "We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $Δn$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$π$-conjugated DUV NLO materials.",
+      "summary_cn": "研究结合演化结构搜索与第一性原理计算，预测无铍深紫外非线性光学晶体LiPNOF，获得热力学与动力学稳定的非中心对称结构。其带隙为7.0电子伏，倍频系数约为同计算条件下KDP的三倍，可实现189.5纳米倍频；多目标性能位于帕累托前沿，数据驱动模型支持其可合成性，仍待实验验证。",
+      "pdf_filename": "2612.03485.pdf",
+      "crawled_date": "2026-12-03",
+      "notes": "以MatterSim机器学习势加速USPEX晶体搜索，结合声子与凸包验证及数据驱动合成前驱体推荐，构建无铍深紫外光学晶体的结构—性能—可合成性筛选链条，契合组内功能材料设计与动力学稳定性评估方向，但目前仍属待实验验证的理论预测。",
+      "pdf_url": "https://arxiv.org/pdf/2612.03485"
+    },
     {
       "arxiv_id": "2611.40689",
       "title": "Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models",
