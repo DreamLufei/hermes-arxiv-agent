@@ -1,10 +1,24 @@
 {
-  "count": 202,
+  "count": 203,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-12-03",
+  "crawled_date_max": "2026-12-04",
   "published_date_min": "2026-04-22",
-  "published_date_max": "2026-12-02",
+  "published_date_max": "2026-12-03",
   "papers": [
+    {
+      "arxiv_id": "2612.05888",
+      "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+      "authors": "Harveen Kaur, Edgar Olehnovics, Venkat Kapil, Matteo Salvalaglio",
+      "affiliations": "Thomas Young Centre and Department of Chemical Engineering, University College London, London WC1E 7JE, U.K.; Department of Physics, University College London, London WC1E 7JE, U.K.",
+      "published_date": "2026-12-03",
+      "categories": "cond-mat.mtrl-sci, physics.chem-ph",
+      "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the importance of accounting for anharmonicity when predicting their relative thermodynamic stability.",
+      "summary_cn": "将微调的MACE原子间势与归一化流结合，以单步自由能估计替代多中间态热力学积分，计算分子晶体非谐晶格自由能。X23数据集上，非谐修正平均绝对值为0.85千焦/摩尔，约四成体系超过1千焦/摩尔，主要源于构型熵，提示晶体多晶型稳定性排序不可忽略非谐效应。",
+      "pdf_filename": "2612.05888.pdf",
+      "crawled_date": "2026-12-04",
+      "notes": "将生成式归一化流用于真实分子晶体的非谐熵估计，并与微调机器学习势衔接；X23结果表明非谐修正已达到多晶型能差量级，可为组内晶体热力学稳定性评估与材料筛选补充超越谐近似的自由能判据。",
+      "pdf_url": "https://arxiv.org/pdf/2612.05888"
+    },
     {
       "arxiv_id": "2612.03485",
       "title": "LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material",
