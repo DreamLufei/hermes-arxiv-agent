@@ -1,10 +1,24 @@
 {
-  "count": 213,
+  "count": 214,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-12-10",
+  "crawled_date_max": "2026-12-11",
   "published_date_min": "2026-04-22",
-  "published_date_max": "2026-12-09",
+  "published_date_max": "2026-12-10",
   "papers": [
+    {
+      "arxiv_id": "2612.16718",
+      "title": "Co-designing interatomic potentials with molecular dynamics shifts the accuracy-speed Pareto frontier",
+      "authors": "Yongchao Wu, Xiaoya Chang, Tero Mäkinen, Amin Esfandiarpour, Tapio Ala-Nissila, Mikko Alava",
+      "affiliations": "CSM group, Department of Applied Physics, Aalto University, Finland; MSP group, Department of Applied Physics, Aalto University, Finland; NOMATEN Centre of Excellence, National Centre for Nuclear Research, Poland; Interdisciplinary Centre for Mathematical Modelling and Department of Mathematical Sciences, Loughborough University, United Kingdom",
+      "published_date": "2026-12-10",
+      "categories": "physics.comp-ph",
+      "abstract": "Machine-learned interatomic potentials trained across the periodic table approach quantum-mechanical accuracy, yet their computational and memory costs limit simulations to relatively short time and length scales. These costs are often regarded as inherent to high accuracy, but here we show that they partly arise from designing potentials independently of their simulation engines. We introduce MIRAP, a family of universal interatomic potentials co-designed with a GPU-accelerated molecular dynamics engine, combining efficient, memory-saving computational operations with runtime specialisation of trained models. Trained on OMat24, MIRAP runs up to 80 times faster than potentials of the same accuracy on the same GPU and enables simulations of more than ten billion atoms on 128 GPUs. Across diverse datasets, MIRAP matches or surpasses the accuracy of existing models for materials discovery, molecules and alloys. Our results show that model-engine co-design can substantially improve the computational efficiency and scalability of accurate universal interatomic potentials.",
+      "summary_cn": "提出通用机器学习原子间势MIRAP，将势模型与分子动力学引擎协同设计，以低内存算子和运行时特化降低开销。基于OMat24训练后，同卡同等精度下最高加速80倍，128块GPU可模拟逾百亿原子，并在材料发现、分子与合金任务上达到或超越现有模型精度。",
+      "pdf_filename": "2612.16718.pdf",
+      "crawled_date": "2026-12-11",
+      "notes": "通过多体不变量、成分门控专家合并与分块计算，把通用原子间势的精度优势转化为可扩展分子动力学能力；其同精度提速和超大规模模拟可为组内功能晶体筛选、稳定性验证及科学模型高效化提供直接方法参考。",
+      "pdf_url": "https://arxiv.org/pdf/2612.16718"
+    },
     {
       "arxiv_id": "2612.15193",
       "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
