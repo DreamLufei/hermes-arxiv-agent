@@ -1,10 +1,38 @@
 {
-  "count": 250,
+  "count": 252,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-12-23",
+  "crawled_date_max": "2026-12-24",
   "published_date_min": "2026-04-22",
   "published_date_max": "2026-12-22",
   "papers": [
+    {
+      "arxiv_id": "2610.00794",
+      "title": "Assessment of Long-Range Machine Learning Interatomic Potentials for Defect Energetics in SrTiO$_3$",
+      "authors": "Yee Chit Wong, Marcel F. Langer, Reinhard J. Maurer, Nicholas D. M. Hine",
+      "affiliations": "Department of Physics, University of Warwick, Coventry, UK; Laboratory of Computational Science and Modeling, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland; Faculty of Physics, University of Vienna, Vienna, Austria; Institute of Physical Chemistry, Georg-August University, Göttingen, Germany; Max-Planck-Institute for Multidisciplinary Sciences, Göttingen, Germany",
+      "published_date": "2026-12-22",
+      "categories": "cond-mat.mtrl-sci",
+      "abstract": "Machine learning interatomic potentials (MLIPs) have advanced rapidly in recent years, yet the majority of models remain semilocal in nature and neglect long-range electrostatic interactions. A growing number of long-range models have emerged to address this limitation, but systematic benchmarks comparing their performance on physically realistic systems remain scarce. In this work, we assess three long-range MLIPs -- MACE-POLAR, MACE-LES, and LOREM, against a short-range baseline MACE model, on their ability to capture long-range Coulombic interactions, progressing from idealised synthetic point-charge systems to first-principles data on realistic crystal structures. This progression allows us to isolate model's capability to learn electrostatic interactions from the many competing energy contributions, such as dielectric screening and exchange-correlation, that are present in DFT total energies. As a physically motivated benchmark system, we focus on strontium titanate SrTiO$_3$ with Sr--O Schottky vacancy pairs, a material in which long-range charge interactions play a central role and which serves as a natural stepping stone towards the study of charged polarons and other electronic and optical properties. Building on this benchmark, we further examine oxygen vacancy migration in the presence of the Sr--O Schottky pair, using climbing-image nudged elastic band calculations and molecular dynamics to obtain activation barriers as a function of the vacancy pair separation, providing further extrapolation test of each model's ability to capture the electrostatic effects that govern defect transport.",
+      "summary_cn": "针对钛酸锶锶氧肖特基空位对，比较三种长程机器学习原子间势与短程基线，以合成点电荷和第一性原理数据分离静电学习能力，并结合弹性带与分子动力学检验缺陷输运。长程模型可外推训练中未见的迁移构型，复现邻近锶空位抬高氧迁移势垒的效应，为极性氧化物可靠模拟提供依据。",
+      "pdf_filename": "2610.00794.pdf",
+      "crawled_date": "2026-12-24",
+      "notes": "以合成静电数据和真实钛酸锶缺陷双层基准检验长程机器学习势，并验证未见迁移构型的外推能力，直接服务组内功能晶体模拟及原子势物理可靠性评测。",
+      "pdf_url": "https://arxiv.org/pdf/2610.00794"
+    },
+    {
+      "arxiv_id": "2608.21025",
+      "title": "Soft and chiral phonons in the chiral phase of K3NiO2",
+      "authors": "Hong Dang Nguyen, Fedir Borodavka, Miroslav Lebeda, Nazar Zaremba, Peter Hoehn, Eteri Svanidze, Jan Drahokoupil, Ales Vlk, Stanislav Kamba",
+      "affiliations": "Institute of Physics, Czech Academy of Sciences, Prague, Czech Republic; Faculty of Nuclear Sciences and Physical Engineering, Czech Technical University in Prague, Prague, Czech Republic; Faculty of Mechanical Engineering, Czech Technical University in Prague, Prague, Czech Republic; Max-Planck-Institute for Chemical Physics of Solids, Dresden, Germany",
+      "published_date": "2026-12-21",
+      "categories": "cond-mat.mtrl-sci",
+      "abstract": "Raman scattering measurements confirmed the theoretical prediction that the structural phase transition from the achiral tetragonal to the chiral tetragonal phase, which occurs near 400 K, is induced by a doubly degenerate soft phonon at the Z point of the Brillouin zone. In the low-temperature chiral phase, the soft mode activates in Raman spectra, splits into two components with A1 and B2 symmetries and harden with cooling according to Cochrans law. Lattice dynamics were calculated using both DFT and machine learning interatomic potential in both crystal phases, which allowed us to determine the angular momenta of chiral phonons in individual phonon branches within the Brillouin zone. At the Gamma-point, the calculated soft-mode frequencies correspond very well with experimental values. We also attempted to demonstrate the chirality of E symmetry phonons using circularly polarized Raman scattering, but we were unable to resolve the expected splitting of the phonon bands due to their high effective damping caused by the overlap of many modes. In principle, the soft modes could not split in circularly polarized Raman spectra because the A1 and B2 modes are single degenerate.",
+      "summary_cn": "拉曼实验支持K₃NiO₂约四百开尔文处的手性相变由双重简并软声子驱动，低温软模分裂并随降温硬化。结合密度泛函与机器学习原子间势计算两相晶格动力学，理论给出声子角动量，软模频率与实验吻合；圆偏振拉曼未能分辨预期劈裂，尚未直接验证声子手性。",
+      "pdf_filename": "2608.21025.pdf",
+      "crawled_date": "2026-12-24",
+      "notes": "用预训练机器学习势快速筛查晶体动力学稳定性，复现两相差异与Z点软模失稳，直接关联组内PhononBench；声子角动量由DFT定量确定，可借鉴其AI预筛与高精度验证的分工。",
+      "pdf_url": "https://arxiv.org/pdf/2608.21025"
+    },
     {
       "arxiv_id": "2612.37287",
       "title": "Model-Free Stability Rules in Intermetallics from Simple Geometrical Packing",
