@@ -1,10 +1,24 @@
 {
-  "count": 256,
+  "count": 257,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2026-12-25",
+  "crawled_date_max": "2026-12-26",
   "published_date_min": "2026-04-22",
   "published_date_max": "2026-12-24",
   "papers": [
+    {
+      "arxiv_id": "2612.41092",
+      "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+      "authors": "Rong-Hao Shi",
+      "affiliations": "Institute of Materials, Henan Academy of Sciences, Zhengzhou 450001, China; Erich Schmid Institute of Materials Science, Austrian Academy of Sciences, Leoben 8700, Austria",
+      "published_date": "2026-12-24",
+      "categories": "cond-mat.mtrl-sci, cond-mat.mes-hall",
+      "abstract": "A direct current along the layers of ferroelectric $β''$-In$_2$Se$_3$ rotates its polarization, creates sliding faults and finally turns the crystal amorphous. Which part of the crystal yields first, and whether the lattice is damaged at that stage, remains unclear. We study this first step with density functional theory and with molecular dynamics based on a machine-learning potential validated for this phase. We apply an in-plane electric field or slide the layers past each other, and we compare the free crystal with one whose central Se atoms are held in place. The uniform polar state assigned to the experiment is a saddle point between two states with alternately tilted polarization. When these atoms are held, the energy dissipated in each sliding period disappears, and the barrier for sliding along $\\langle 11\\bar{2}0\\rangle$ rises. Under both drives, the central Se atoms move first and the polarization rotates, while the In lattice remains ordered at and above the drives that turn the polarization. Locking the central Se atoms to the neighboring In planes removes most of the work done by the field, and the lattice still remains ordered. In a defect-free crystal under uniform drive, polarization rotation in $β''$-In$_2$Se$_3$ therefore precedes damage to the lattice and leaves the lattice intact.",
+      "summary_cn": "结合第一性原理与经验证的机器学习势分子动力学，研究β″-In₂Se₃在电场和层间滑移下的响应。通过自由与固定中心Se原子的对照，发现极化旋转由中心Se先行位移触发，且先于晶格损伤；约束Se显著抑制耗散与电场做功，表明无缺陷晶体可在保持晶格有序时完成极化旋转。",
+      "pdf_filename": "2612.41092.pdf",
+      "crawled_date": "2026-12-26",
+      "notes": "以DFT校验的MACE势和约束原子对照，分离铁电晶体中极化旋转与晶格损伤，契合组内功能晶体建模、材料调控与稳定性评估方向；结论限于200 K无缺陷晶体，不宜直接外推至实验非晶化。",
+      "pdf_url": "https://arxiv.org/pdf/2612.41092"
+    },
     {
       "arxiv_id": "2612.41086",
       "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
