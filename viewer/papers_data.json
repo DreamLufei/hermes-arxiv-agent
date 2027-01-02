@@ -1,10 +1,24 @@
 {
-  "count": 280,
+  "count": 281,
   "crawled_date_min": "2026-04-23",
-  "crawled_date_max": "2027-01-01",
+  "crawled_date_max": "2027-01-02",
   "published_date_min": "2026-04-22",
   "published_date_max": "2026-12-31",
   "papers": [
+    {
+      "arxiv_id": "2610.07862",
+      "title": "A self-learning scientific agent for X-ray diffraction",
+      "authors": "Bin Cao, Huichi Zhou, Runyu Yang, Jingsong Li, Yizhi Wang, Shuchen Sun, Yongtai Wu, Xu Dong, Hanyu Gao, Peng Fei Liang, Yan Song, Zhongwei Yu, Lawrence W-Y Wong, Yang Ren, Lu-Tao Weng, Tong-Yi Zhang, Jun Wang",
+      "affiliations": "Guangzhou Municipal Key Laboratory of Materials Informatics, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China; Department of Computer Science, University College London, London, UK; AI Lab, The Yangtze River Delta, Changzhou, China; Institute of Automation, Chinese Academy of Sciences, Beijing, China; Materials Characterization and Preparation Facility, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, China; Department of Physics, City University of Hong Kong, Hong Kong, China; Materials Genome Institute, Shanghai University, Shanghai, China",
+      "published_date": "2026-12-31",
+      "categories": "cond-mat.mtrl-sci, cs.AI, cs.LG",
+      "abstract": "The history of science is a history of learning how to learn from the physical world. Can artificial intelligence acquire this ability? We introduce Gan Jiang, a scientific agent equipped with domain-specific workflows and tools that uses prediction errors to improve how it acquires and interprets evidence. In powder X-ray diffraction, Gan Jiang autonomously controls experiments and uses each measured pattern to guide the next scan towards identifying the underlying crystal structures. Through recursive self-improvement, it learns from failed refinements by revising and testing its own analysis code. Given the crystalline phases, the revised code independently characterised materials from unseen diffraction patterns without further intervention from a language model. Across 900 paired tests, Gan Jiang reduced refinement failures by 77\\%, from 389 to 88, and improved weighted mean fit scores across all three refinement programs. These results show that a scientific agent can distil what it learns from a single experiment into a procedure that others can test and reuse. Once validated, such procedures could transform one laboratory's experience into scientific expertise shared worldwide.",
+      "summary_cn": "研究提出科学智能体Gan Jiang，以衍射预测误差指导后续扫描，并通过修改与测试分析代码从精修失败中学习。修订流程在给定晶相后可脱离语言模型处理未见谱图；900组配对测试中，精修失败由389次降至88次，减少77%，三种精修程序的加权平均拟合评分均提高。",
+      "pdf_filename": "2610.07862.pdf",
+      "crawled_date": "2027-01-02",
+      "notes": "将X射线衍射测量、晶相识别与精修代码自改进连接成物理证据驱动闭环，可直接借鉴于组内科学智能体与晶体发现流程；跨样本精修验证以已知晶相为前提，尚不能等同于未知晶体结构的完全自主解析。",
+      "pdf_url": "https://arxiv.org/pdf/2610.07862"
+    },
     {
       "arxiv_id": "2612.50927",
       "title": "A universal model for quasiparticle electronic structure",
